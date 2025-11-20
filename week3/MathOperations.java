@@ -1,35 +1,16 @@
 package week3;
 
+import java.util.Scanner;
 
-/**
- * Write a description of class MathOperations here.
- *
- * @author (your name)
- * @version (a version number or a date)
- */
 public class MathOperations
 {
-    // instance variables - replace the example below with your own
-    private int x;
-
-    /**
-     * Constructor for objects of class MathOperations
-     */
-    public MathOperations()
-    {
-        // initialise instance variables
-        x = 0;
+    public static void main(String[] arg){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the grade");
+        int studentgrade = sc.nextInt();
+        String Result =(studentgrade>= 40)?"Pass":"Fail";
+        System.out.println("The student has" + Result);
+        
+        }
     }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
-    }
-}
+    
